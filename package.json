@@ -72,7 +72,7 @@
   "devDependencies": {
     "@puppeteer/browsers": "^3.0.4",
     "@tailwindcss/postcss": "^4",
-    "@tauri-apps/cli": "^2.11.2",
+    "@tauri-apps/cli": "^2.11.3",
     "@types/better-sqlite3": "^7.6.13",
     "@types/node": "^25",
     "@types/react": "^19",
